@@ -57,9 +57,10 @@ export default function Hero() {
 
       <div className="relative z-10 w-full max-w-[1400px] mx-auto px-5 sm:px-8 grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-16 items-center">
         <div
-          className={`lg:col-span-6 flex flex-col items-start transition-all duration-1000 ease-out ${isMounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
+          className={`lg:col-span-6 flex flex-col items-center lg:items-start text-center lg:text-left transition-all duration-1000 ease-out ${isMounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
             }`}
         >
+          {/* Badge - Centered on mobile */}
           <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-full bg-white/5 border border-white/10 backdrop-blur-md mb-6 sm:mb-8 shadow-[0_4px_20px_rgba(0,0,0,0.2)]">
             <svg
               xmlns="http://www.w3.org/2000/svg"
@@ -79,49 +80,47 @@ export default function Hero() {
             </span>
           </div>
 
-          <h1 className="text-white font-light tracking-tighter leading-[1.05] mb-5 sm:mb-6 w-full text-left">
+          {/* Heading - Centered on mobile */}
+          <h1 className="text-white font-light tracking-tighter leading-[1.05] mb-5 sm:mb-6 w-full">
             <span className="block text-[clamp(48px,12vw,110px)] mb-2">Explore the</span>
             <span className="block text-[clamp(48px,12vw,110px)] font-medium text-transparent bg-clip-text bg-gradient-to-r from-white to-white/50">
               Unseen.
             </span>
           </h1>
 
-          <div className="w-full text-center lg:text-left text-white/80 text-[22px] sm:text-[24px] lg:text-[28px] mb-10 sm:mb-12 font-light h-[80px] sm:h-auto">
+          {/* Subtext - Centered on mobile */}
+          <div className="w-full text-white/80 text-[20px] sm:text-[24px] lg:text-[28px] mb-10 sm:mb-12 font-light h-[80px] sm:h-auto">
             Find your perfect escape in <br className="sm:hidden" />
-            <span className="text-[#c9a84c] font-medium inline-block min-w-[150px]">
+            <span className="text-[#c9a84c] font-medium inline-block min-w-[120px] sm:min-w-[150px]">
               {displayText}
               <span className="animate-pulse">|</span>
             </span>
           </div>
 
-          {/* Buttons Section - Horizontal Scroll removed, strictly scaled for mobile, desktop completely untouched */}
-          <div className="flex flex-row items-center gap-2 sm:gap-4 w-full pb-1 sm:pb-0">
+          {/* Buttons Section - Horizontal row forced, centered on mobile */}
+          <div className="flex flex-row items-center justify-center lg:justify-start gap-2.5 sm:gap-4 w-full">
             <Link
               href="#packages"
-              className="group relative inline-flex items-center gap-2 sm:gap-3 lg:gap-4 h-11 sm:h-14 lg:h-16 bg-white/5 hover:bg-white/10 backdrop-blur-md border border-white/10 hover:border-[#c9a84c]/30 rounded-full pl-4 sm:pl-6 lg:pl-8 pr-1.5 sm:pr-2 transition-all duration-500 overflow-hidden flex-shrink-0 shadow-[0_8px_30px_rgba(0,0,0,0.2)]"
+              className="group relative inline-flex items-center gap-2 sm:gap-3 lg:gap-4 h-12 sm:h-14 lg:h-16 bg-white/5 hover:bg-white/10 backdrop-blur-md border border-white/10 hover:border-[#c9a84c]/30 rounded-full pl-4 sm:pl-6 lg:pl-8 pr-1.5 sm:pr-2 transition-all duration-500 overflow-hidden flex-shrink-0 shadow-[0_8px_30px_rgba(0,0,0,0.2)]"
             >
               <div className="absolute inset-0 bg-gradient-to-r from-[#c9a84c]/0 via-[#c9a84c]/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
-
               <span className="relative z-10 text-[12px] sm:text-[15px] lg:text-[16px] font-medium text-white group-hover:text-[#c9a84c] transition-colors duration-300 whitespace-nowrap">
                 View Packages
               </span>
-
-              <div className="relative z-10 w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 rounded-full bg-white text-black flex items-center justify-center group-hover:bg-[#c9a84c] group-hover:text-white transition-colors duration-300 flex-shrink-0">
+              <div className="relative z-10 w-9 h-9 sm:w-10 sm:h-10 lg:w-12 lg:h-12 rounded-full bg-white text-black flex items-center justify-center group-hover:bg-[#c9a84c] group-hover:text-white transition-colors duration-300 flex-shrink-0">
                 <span className="text-[14px] sm:text-[18px] lg:text-[20px] leading-none group-hover:translate-x-1 transition-transform duration-300">→</span>
               </div>
             </Link>
 
             <a
               href="tel:+919733695089"
-              className="group relative inline-flex items-center gap-2 sm:gap-3 lg:gap-4 h-11 sm:h-14 lg:h-16 bg-white/5 hover:bg-white/10 backdrop-blur-md border border-white/10 hover:border-[#c9a84c]/50 rounded-full pl-4 sm:pl-6 lg:pl-8 pr-1.5 sm:pr-2 transition-all duration-500 overflow-hidden flex-shrink-0 shadow-[0_8px_30px_rgba(0,0,0,0.2)]"
+              className="group relative inline-flex items-center gap-2 sm:gap-3 lg:gap-4 h-12 sm:h-14 lg:h-16 bg-white/5 hover:bg-white/10 backdrop-blur-md border border-white/10 hover:border-[#c9a84c]/50 rounded-full pl-4 sm:pl-6 lg:pl-8 pr-1.5 sm:pr-2 transition-all duration-500 overflow-hidden flex-shrink-0 shadow-[0_8px_30px_rgba(0,0,0,0.2)]"
             >
               <div className="absolute inset-0 bg-gradient-to-r from-[#c9a84c]/0 via-[#c9a84c]/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none"></div>
-
               <span className="relative z-10 text-[12px] sm:text-[15px] lg:text-[16px] font-medium text-[#c9a84c] group-hover:text-white transition-colors duration-300 whitespace-nowrap">
                 Contact Us
               </span>
-
-              <div className="relative z-10 w-8 h-8 sm:w-10 sm:h-10 lg:w-12 lg:h-12 rounded-full bg-[#c9a84c] text-white flex items-center justify-center group-hover:bg-white group-hover:text-[#c9a84c] transition-colors duration-300 flex-shrink-0">
+              <div className="relative z-10 w-9 h-9 sm:w-10 sm:h-10 lg:w-12 lg:h-12 rounded-full bg-[#c9a84c] text-white flex items-center justify-center group-hover:bg-white group-hover:text-[#c9a84c] transition-colors duration-300 flex-shrink-0">
                 <svg
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 24 24"
@@ -130,7 +129,7 @@ export default function Hero() {
                   strokeWidth="2"
                   strokeLinecap="round"
                   strokeLinejoin="round"
-                  className="w-3.5 h-3.5 sm:w-4 sm:h-4 lg:w-5 lg:h-5 group-hover:scale-110 transition-transform duration-300"
+                  className="w-3.5 h-3.5 sm:w-4 lg:w-5 lg:h-5 group-hover:scale-110 transition-transform duration-300"
                 >
                   <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
                 </svg>
@@ -140,7 +139,7 @@ export default function Hero() {
         </div>
 
         <div
-          className={`lg:col-span-6 relative w-full h-[55vh] sm:h-[60vh] lg:h-[75vh] mt-10 lg:mt-0 transition-all duration-1000 delay-300 ease-out ${isMounted ? "opacity-100 translate-y-0 lg:translate-x-0 lg:translate-y-0" : "opacity-0 translate-y-12 lg:translate-y-0 lg:translate-x-12"
+          className={`lg:col-span-6 relative w-full h-[55vh] sm:h-[60vh] lg:h-[75vh] mt-10 lg:mt-0 transition-all duration-1000 delay-300 ease-out ${isMounted ? "opacity-100 translate-y-0" : "opacity-0 translate-y-12"
             }`}
         >
           <div className="relative w-full h-full rounded-[24px] sm:rounded-[32px] lg:rounded-l-[40px] lg:rounded-r-none overflow-hidden shadow-[0_10px_40px_rgba(0,0,0,0.6)] group">
@@ -163,7 +162,7 @@ export default function Hero() {
                 alt="Featured Property"
               />
             </div>
-            <div className="overflow-hidden">
+            <div className="overflow-hidden text-left">
               <p className="text-[#c9a84c] text-[10px] font-bold tracking-[0.15em] uppercase mb-1">
                 Featured Location
               </p>
@@ -173,7 +172,6 @@ export default function Hero() {
             </div>
           </div>
         </div>
-
       </div>
     </section>
   );
