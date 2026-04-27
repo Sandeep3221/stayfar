@@ -9,11 +9,18 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+        green:    "var(--green)",
+        ivory:    "var(--ivory)",
+        gold:     "var(--gold)",
+        charcoal: "var(--charcoal)",
+      },
+      fontFamily: {
+        serif:  ["var(--font-instrument-serif)", "Georgia", "serif"],
+        barlow: ["var(--font-barlow)", "system-ui", "sans-serif"],
       },
     },
   },
   plugins: [],
 };
+
 export default config;
